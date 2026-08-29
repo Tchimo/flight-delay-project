@@ -84,7 +84,7 @@ Para checar se os resultados do XGBoost não eram fruto de uma divisão de trein
    pip install pandas numpy scikit-learn xgboost lightgbm catboost imbalanced-learn matplotlib
    ```
 3. Os dados brutos da ANAC (CSVs públicos, disponíveis em [dados.gov.br](https://www.gov.br/anac/pt-br)) devem estar na pasta `data/anac/`
-4. Abra `flight_delay_corrigido.ipynb` no Jupyter ou Google Colab e execute todas as células em ordem
+4. Abra `flight_delay.ipynb` no Kaggle, Jupyter ou Google Colab e execute todas as células em ordem
 
 ---
 
